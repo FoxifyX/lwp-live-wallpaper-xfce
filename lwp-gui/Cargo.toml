@@ -1,0 +1,13 @@
+[package]
+name = "lwp-gui"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "lwp-gui"
+path = "src/main.rs"
+
+[dependencies]
+lwp = { path = "../lwp" }
+gtk = "0.18"
+glib = "0.18"
