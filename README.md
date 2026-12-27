@@ -76,7 +76,7 @@ source "$HOME/.cargo/env"
 Clone the repository (replace with your repository URL):
 
 ```sh
-git clone https://github.com/<your-username>/<your-repo>.git
+git clone https://github.com/FoxifyX/lwp-live-wallpaper-xfce.git
 cd <your-repo>/Live-Wallpaper
 ```
 
