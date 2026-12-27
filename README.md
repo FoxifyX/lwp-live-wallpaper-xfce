@@ -262,6 +262,3 @@ Live-Wallpaper/
 
 ---
 
-## 📄 License
-
-No license has been specified yet. Add a `LICENSE` file before distributing or accepting contributions.
